@@ -24,16 +24,15 @@ This is my first PCB design project created using **KiCad**. The project focuses
 ## Project Gallery
 
 ### Circuit Schematic
-![Schematic](schematic.png)
+![Circuit Schematic](Schematic.png)
 
 ### PCB Layout
 
-![PCB Layout](pcb-layout.png)
+![PCB Layout](PCB%20Layout.png)
 
-![PCB Layout](pcb-layout.png)
 ### 3D PCB View
 
-![3D PCB View](pcb-3d-view.png)
+![3D PCB View](3D%20PCB%20View.png)
 
 ## Learning Outcomes
 - Basic PCB designing using KiCad
